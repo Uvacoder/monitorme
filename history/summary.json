@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/abclinks.vercel.app.ico",
     "slug": "my-links",
     "status": "down",
-    "uptime": "97.88%",
-    "uptimeDay": "92.40%",
-    "uptimeWeek": "98.91%",
+    "uptime": "97.81%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "85.07%",
     "uptimeMonth": "54.90%",
-    "uptimeYear": "91.77%",
+    "uptimeYear": "91.51%",
     "time": 137,
-    "timeDay": 41,
-    "timeWeek": 102,
-    "timeMonth": 119,
+    "timeDay": 47,
+    "timeWeek": 100,
+    "timeMonth": 120,
     "timeYear": 136,
     "dailyMinutesDown": {
       "2026-03-01": 22,
@@ -48,7 +48,8 @@
       "2026-11-07": 1440,
       "2026-11-06": 1440,
       "2026-11-05": 106,
-      "2026-12-22": 109
+      "2026-12-23": 281,
+      "2026-12-22": 1223
     }
   },
   {
@@ -57,15 +58,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/abcportfolio15.vercel.app.ico",
     "slug": "abcportfolio15",
     "status": "up",
-    "uptime": "72.18%",
+    "uptime": "72.20%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 126,
-    "timeDay": 70,
-    "timeWeek": 123,
-    "timeMonth": 134,
+    "timeDay": 178,
+    "timeWeek": 125,
+    "timeMonth": 137,
     "timeYear": 125,
     "dailyMinutesDown": {
       "2026-03-01": 22
@@ -82,11 +83,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 275,
-    "timeDay": 329,
-    "timeWeek": 260,
-    "timeMonth": 254,
-    "timeYear": 268,
+    "time": 274,
+    "timeDay": 122,
+    "timeWeek": 239,
+    "timeMonth": 248,
+    "timeYear": 267,
     "dailyMinutesDown": {}
   }
 ]
